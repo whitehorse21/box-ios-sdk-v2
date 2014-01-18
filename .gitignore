@@ -20,3 +20,5 @@ DerivedData
 .idea/
 *.hmap
 *.xccheckout
+config.bat
+node_modules
